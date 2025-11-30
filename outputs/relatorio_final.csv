@@ -1,0 +1,5 @@
+Dataset,Modelo,Acurácia Treino (%),Acurácia Teste (%),Loss Final,Tempo Inferência (ms),Épocas
+CIFAR10,ResNet18,90.32,87.81,0.2804,473.67,5
+CIFAR10,MobileNetV2,88.95,87.15,0.3283,472.53,5
+FashionMNIST,ResNet18,93.37,92.20,0.1844,495.91,5
+FashionMNIST,MobileNetV2,92.58,91.10,0.2106,513.75,5
